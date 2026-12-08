@@ -45,7 +45,7 @@
 <div class="actions"><button id="send" type="submit">Отправить ответы</button><p class="privacy">Ответы будут использованы для улучшения кулинарного приложения.</p><div id="status" class="status" role="status"></div></div>
 </form><div class="foot">Спасибо, что помогаете нам становиться лучше ♡</div></main>
 <script>
-const SCRIPT_URL="ВСТАВЬТЕ_URL_ВЕБ_ПРИЛОЖЕНИЯ_СЮДА";
+const SCRIPT_URL="https://script.google.com/macros/s/AKfycbwxrYSuQ4YcGm-tep0vXmkSNZjvZD9WZvvhUTa2UZx6USz6aSEqAGjFPchN-2BUjAJX/exec";
 document.querySelectorAll(".scale").forEach(g=>{const min=1,max=Number(g.dataset.max||5);for(let n=min;n<=max;n++){const l=document.createElement("label"),i=document.createElement("input"),s=document.createElement("span");i.type="radio";i.name=g.dataset.name;i.value=n;if(g.dataset.required)i.required=true;s.textContent=n;l.append(i,s);g.append(l)}});
 const form=document.getElementById("survey"),bar=document.getElementById("bar"),pct=document.getElementById("pct");
 function progress(){const req=[...form.querySelectorAll("[required]")],names=[...new Set(req.map(x=>x.name))],done=names.filter(n=>form.querySelector(`[name="${n}"]:checked`)||form.querySelector(`[name="${n}"]:not([type=radio]):valid`)?.value).length,p=Math.round(done/Math.max(names.length,1)*100);bar.style.width=p+"%";pct.textContent=p+"%"}
