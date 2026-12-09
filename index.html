@@ -13,9 +13,9 @@
       --ink: #20251f;
       --muted: #70786f;
       --line: #e4e9e0;
-      --orange: ##FFCC99;
-      --orange-dark: #EC7C26;
-      --soft: #fff1df;
+      --orange: #FFB366;
+      --orange-dark: #F28A2E;
+      --soft: #FFF2E5;
       font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
     }
 
@@ -41,7 +41,7 @@
       padding: 30px;
       border-radius: 24px;
       color: white;
-      background: linear-gradient(135deg, #FF8800, #ffad45);
+      background: linear-gradient(135deg, #FFB366, #FFC78F);
       margin-bottom: 16px;
     }
 
@@ -167,7 +167,7 @@
 
     textarea:focus {
       border-color: var(--orange);
-      box-shadow: 0 0 0 3px #FF88001c;
+      box-shadow: 0 0 0 3px #FFAD451c;
     }
 
     /* Шкала оценок */
@@ -211,7 +211,7 @@
     }
 
     .scale input:focus-visible + span {
-      outline: 3px solid #FF880055;
+      outline: 3px solid #FFAD4555;
       outline-offset: 2px;
     }
 
@@ -260,26 +260,37 @@
       padding: 20px;
     }
 
-    button {
+    button,
+    .actions button#send {
+      display: block;
       width: 100%;
       border: 0;
       border-radius: 12px;
-      background: var(--orange);
-      color: white;
+      background: #FFB366 !important;
+      background-color: #FFB366 !important;
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff;
       padding: 14px;
       font: inherit;
       font-weight: 750;
       cursor: pointer;
-      transition: background .2s;
+      appearance: none;
+      -webkit-appearance: none;
+      transition: background-color .2s;
     }
 
-    button:hover {
-      background: var(--orange-dark);
+    button:hover,
+    .actions button#send:hover {
+      background: #F28A2E !important;
+      background-color: #F28A2E !important;
     }
 
-    button:disabled {
-      opacity: .6;
+    button:disabled,
+    .actions button#send:disabled {
+      opacity: .75;
       cursor: wait;
+      background: #FFB366 !important;
+      background-color: #FFB366 !important;
     }
 
     .privacy,
@@ -502,19 +513,11 @@
         Отправить ответы
       </button>
 
-      <p class="privacy">
-        Ответы будут использованы для улучшения кулинарного приложения.
-      </p>
-
       <div id="status" class="status" role="status"
            aria-live="polite"></div>
     </div>
 
   </form>
-
-  <div class="foot">
-    Спасибо, что помогаете нам становиться лучше ♡
-  </div>
 
 </main>
 
